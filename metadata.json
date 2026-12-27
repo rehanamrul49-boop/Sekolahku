@@ -1,0 +1,6 @@
+{
+  "name": "SiSekolah - Administrasi Sekolah",
+  "description": "Aplikasi administrasi sekolah terpadu untuk mengelola data siswa, guru, kelas, jadwal pelajaran, absensi harian, nilai rapor, keuangan SPP, persuratan, dan pengumuman.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
